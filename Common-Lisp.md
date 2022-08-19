@@ -45,3 +45,10 @@ inn symlinks til egne prosjekter der for å lett åpne dem.
 ## Editor
 
 Emacs (og distribusjoner som [[Doom Emacs]]) har god støtte for Lisp ut av boksen.
+
+## Ressurser
+
+- [common-lisp.net](https://common-lisp.net/): Common Lisp Foundation drevet side. Liste med nyttige ressurser m.m.
+- [Common Lisp: A Gentle Introduction to Symbolic Computation](https://www.cs.cmu.edu/~dst/LispBook/): Introduksjonsbok (gratis). Har mange øvelser.
+- [Practical Common Lisp](https://gigamonkeys.com/book/): Introduksjonsbok (gratis)
+- [Awesome Common Lisp](https://awesome-cl.com/): A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.
