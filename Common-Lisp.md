@@ -41,3 +41,7 @@ Dette gjøres også fra Lisp REPL
 For å laste inn et bibliotek benytter man `(ql:quickload "navnet-på-systemet")`.
 Den vil også søke gjennom `~/quicklisp/local-projects`, så man kan f.eks. legge
 inn symlinks til egne prosjekter der for å lett åpne dem.
+
+## Editor
+
+Emacs (og distribusjoner som [[Doom Emacs]]) har god støtte for Lisp ut av boksen.
