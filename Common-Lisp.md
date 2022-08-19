@@ -42,6 +42,12 @@ For å laste inn et bibliotek benytter man `(ql:quickload "navnet-på-systemet")
 Den vil også søke gjennom `~/quicklisp/local-projects`, så man kan f.eks. legge
 inn symlinks til egne prosjekter der for å lett åpne dem.
 
+For å starte [clog-builder](https://github.com/rabbibotton/clog):
+```
+* (ql:quickload "clog/tools")
+* (clog-tools:clog-builder)
+```
+
 ## Editor
 
 Emacs (og distribusjoner som [[Doom Emacs]]) har god støtte for Lisp ut av boksen.
